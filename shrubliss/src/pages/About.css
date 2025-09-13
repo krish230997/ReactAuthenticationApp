@@ -1,0 +1,55 @@
+.about-page {
+    font-family: 'Roboto', sans-serif;
+    padding: 3rem;
+    background-color: #f9f9f9;
+    text-align: center;
+  }
+  
+  .about-page h2 {
+    font-size: 2.5rem;
+    color: #3e3e3e;
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+  }
+  
+  .intro-text {
+    font-size: 1.2rem;
+    color: #555;
+    margin-bottom: 2rem;
+    line-height: 1.8;
+    font-weight: 400;
+    max-width: 800px;
+    margin: 0 auto;
+  }
+  
+  .image-container {
+    margin-top: 2rem;
+    position: relative;
+  }
+  
+  .about-image {
+    width: 100%;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  .premium-experience, .sustainability {
+    margin-top: 3rem;
+  }
+  
+  .premium-experience h3, .sustainability h3 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 1rem;
+  }
+  
+  .premium-experience p, .sustainability p {
+    font-size: 1.1rem;
+    color: #666;
+    line-height: 1.6;
+    max-width: 800px;
+    margin: 0 auto;
+  }
+  

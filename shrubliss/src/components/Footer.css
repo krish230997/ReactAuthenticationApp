@@ -1,0 +1,44 @@
+/* General Footer Styling */
+footer {
+    background-color: #2c3e50; /* Dark background color */
+    color: #ecf0f1; /* Light text color */
+    padding: 30px 0; /* Space inside the footer */
+    text-align: center; /* Center the text */
+    font-family: 'Arial', sans-serif; /* Font for the footer */
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+  }
+  
+  /* Footer Text Styling */
+  footer p {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 300; /* Light font weight */
+    letter-spacing: 1px; /* Slight space between letters for clarity */
+  }
+  
+  /* Footer Bottom Section */
+  footer p a {
+    text-decoration: none;
+    color: #ecf0f1;
+    font-weight: bold;
+    transition: color 0.3s ease;
+  }
+  
+  footer p a:hover {
+    color: #ff6347; /* Highlight color on hover */
+  }
+  
+  /* Mobile Responsiveness */
+  @media (max-width: 768px) {
+    footer {
+      padding: 20px 10px; /* Less padding on smaller screens */
+    }
+  
+    footer p {
+      font-size: 14px; /* Slightly smaller font on mobile */
+    }
+  }
+  

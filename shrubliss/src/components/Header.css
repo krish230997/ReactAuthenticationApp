@@ -1,0 +1,141 @@
+/* Header styling */
+header {
+  background-color: #333; /* Dark background color */
+  color: white;
+  padding: 15px 0; /* Padding for spacing */
+  position: sticky; /* Keeps the header fixed at the top */
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Add subtle shadow for a sleek look */
+}
+
+/* Logo container and styles */
+.logo-container {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  text-decoration: none; /* Remove underline */
+  color: white; /* White text */
+}
+
+.logo-img {
+  width: 40px; /* Adjust logo size */
+  height: auto;
+  margin-right: 10px; /* Space between logo and name */
+}
+
+.logo h1 {
+  font-size: 24px;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin: 0;
+  letter-spacing: 2px; /* Space between letters for a cleaner look */
+}
+
+/* Navigation styles */
+nav {
+  display: flex;
+  justify-content: center; /* Center align the nav links */
+  align-items: center;
+}
+
+ul {
+  list-style-type: none; /* Remove default list styles */
+  padding: 0;
+  margin: 0;
+  display: flex; /* Align links horizontally */
+}
+
+li {
+  margin: 0 20px; /* Space between each link */
+}
+
+a {
+  text-decoration: none; /* Remove underline */
+  color: white; /* White color for links */
+  font-size: 18px; /* Font size */
+  font-weight: bold; /* Make text bold */
+  text-transform: uppercase; /* Uppercase letters */
+  padding: 10px 15px; /* Add padding around the link */
+  border-radius: 5px; /* Rounded corners */
+  transition: all 0.3s ease; /* Smooth transition for hover effect */
+}
+
+a:hover {
+  background-color: #ff6347; /* Tomato color on hover */
+  color: white; /* Change text color on hover */
+  transform: scale(1.1); /* Slightly scale the link */
+}
+
+/* Mobile responsive styling */
+@media (max-width: 768px) {
+  header {
+    padding: 10px 15px; /* Reduced padding for smaller screens */
+    flex-direction: column; /* Stack the logo and nav vertically */
+    align-items: flex-start; /* Align items to the left on mobile */
+    justify-content: flex-start;
+  }
+
+  .logo-container {
+    margin-bottom: 15px; /* Space between logo and nav links */
+  }
+
+  nav {
+    width: 100%; /* Make nav take full width on mobile */
+    flex-direction: column; /* Stack items vertically on mobile */
+    align-items: flex-start; /* Align items to the left */
+  }
+
+  ul {
+    width: 100%; /* Make the nav list take full width */
+    flex-direction: column; /* Stack the links vertically */
+    align-items: flex-start;
+  }
+
+  li {
+    margin: 10px 0; /* Space between items on mobile */
+    
+  }
+
+  a {
+    width: 100%; /* Make links full-width on small screens */
+    text-align: left; /* Align text to the left */
+    padding: 12px 15px; /* Add more padding for better clickability */
+  }
+
+  /* Mobile Menu Button */
+  .menu-btn {
+    display: block; /* Display a menu button on mobile */
+    background-color: #ff6347;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: bold;
+    width: 100%;
+    margin-top: 15px;
+  }
+
+  /* Mobile navigation (hidden by default) */
+  .mobile-nav {
+    display: none; /* Hidden by default */
+    width: 100%;
+    background-color: #333;
+    padding: 10px;
+    margin-top: 10px;
+  }
+
+  .mobile-nav.active {
+    display: block; /* Show on active state */
+  }
+}
